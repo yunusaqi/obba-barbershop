@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Obba Barbershop</title>
+
+    <link
+        rel="stylesheet"
+        href="Style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ==================================================
+     NAVBAR
+================================================== -->
+
+<header class="navbar">
+
+    <!-- LOGO -->
+
+    <div class="logo">
+
+        <span class="logo-main">
+            OBBA
+        </span>
+
+        <span class="logo-sub">
+            BARBERSHOP
+        </span>
+
+    </div>
+
+
+    <!-- MOBILE MENU BUTTON -->
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open menu"
+    >
+        ☰
+    </button>
+
+
+    <!-- NAVIGATION -->
+
+    <nav id="navMenu">
+
+        <a href="#home">
+            Home
+        </a>
+
+        <a href="#services">
+            Services
+        </a>
+
+        <a href="#barbers">
+            Barbers
+        </a>
+
+        <a href="#gallery">
+            Gallery
+        </a>
+
+        <a href="#booking">
+            Booking
+        </a>
+
+        <a href="#location">
+            Location
+        </a>
+
+        <a href="#contact">
+            Contact
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- ==================================================
+     HERO
+================================================== -->
+
+<section
+    id="home"
+    class="hero"
+>
+
+    <div class="hero-content">
+
+        <p class="small-title">
+            WELCOME TO
+        </p>
+
+
+        <h1 class="hero-logo">
+
+            <span class="hero-logo-main">
+                OBBA
+            </span>
+
+            <span class="hero-logo-sub">
+                BARBERSHOP
+            </span>
+
+        </h1>
+
+
+        <p class="subtitle">
+            Sharp Cuts. Clean Style.
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a
+                href="#services"
+                class="btn gold-btn"
+            >
+                View Services
+            </a>
+
+
+            <a
+                href="#booking"
+                class="btn outline-btn"
+            >
+                Book Now
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==================================================
+     SERVICES
+================================================== -->
+
+<section
+    id="services"
+    class="services"
+>
+
+    <p class="section-small">
+        WHAT WE OFFER
+    </p>
+
+    <h2>
+        Our Services
+    </h2>
+
+
+    <div class="service-container">
+
+
+        <div class="service-card">
+
+            <h3>
+                Classic Haircut
+            </h3>
+
+            <p>
+                Clean and professional haircut.
+            </p>
+
+            <span>
+                €20
+            </span>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <h3>
+                Skin Fade
+            </h3>
+
+            <p>
+                Fresh fade with a sharp finish.
+            </p>
+
+            <span>
+                €25
+            </span>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <h3>
+                Beard Trim
+            </h3>
+
+            <p>
+                Shape and clean your beard.
+            </p>
+
+            <span>
+                €12
+            </span>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <h3>
+                Haircut + Beard
+            </h3>
+
+            <p>
+                Complete haircut and beard service.
+            </p>
+
+            <span>
+                €30
+            </span>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ==================================================
+     BARBERS
+================================================== -->
+
+<section
+    id="barbers"
+    class="barbers"
+>
+
+    <p class="section-small">
+        MEET THE TEAM
+    </p>
+
+    <h2>
+        Our Barbers
+    </h2>
+
+
+    <div class="barber-container">
+
+
+        <div class="barber-card">
+
+            <img
+                src="image/barber1.jpg"
+                alt="Barber Adam"
+            >
+
+            <h3>
+                Adam
+            </h3>
+
+            <p>
+                Fade & Classic Cuts
+            </p>
+
+        </div>
+
+
+        <div class="barber-card">
+
+            <img
+                src="image/barber2.jpg"
+                alt="Barber Youssef"
+            >
+
+            <h3>
+                Youssef
+            </h3>
+
+            <p>
+                Beard & Modern Styles
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ==================================================
+     GALLERY
+================================================== -->
+
+<section
+    id="gallery"
+    class="gallery"
+>
+
+    <p class="section-small">
+        OUR WORK
+    </p>
+
+    <h2>
+        Gallery
+    </h2>
+
+
+    <div class="gallery-slider">
+
+
+        <!-- LEFT ARROW -->
+
+        <button
+            class="gallery-btn prev-btn"
+            type="button"
+            aria-label="Previous image"
+        >
+            &#10094;
+        </button>
+
+
+        <!-- IMAGES -->
+
+        <div class="gallery-window">
+
+            <div class="gallery-track">
+
+                <img
+                    src="image/gallery1.jpg"
+                    alt="Haircut 1"
+                >
+
+                <img
+                    src="image/gallery2.jpg"
+                    alt="Haircut 2"
+                >
+
+                <img
+                    src="image/gallery3.jpg"
+                    alt="Haircut 3"
+                >
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT ARROW -->
+
+        <button
+            class="gallery-btn next-btn"
+            type="button"
+            aria-label="Next image"
+        >
+            &#10095;
+        </button>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ==================================================
+     BOOKING
+================================================== -->
+
+<section
+    id="booking"
+    class="booking"
+>
+
+    <p class="section-small">
+        MAKE AN APPOINTMENT
+    </p>
+
+    <h2>
+        Book Your Cut
+    </h2>
+
+
+    <div class="booking-form">
+
+
+        <label for="customerName">
+            Your Name
+        </label>
+
+        <input
+            type="text"
+            id="customerName"
+            placeholder="Enter your name"
+        >
+
+
+        <label for="customerPhone">
+            Your Phone Number
+        </label>
+
+        <input
+            type="tel"
+            id="customerPhone"
+            placeholder="e.g. 087 123 4567"
+        >
+
+
+        <label for="service">
+            Choose a Service
+        </label>
+
+        <select id="service">
+
+            <option value="">
+                Select Service
+            </option>
+
+            <option value="Classic Haircut">
+                Classic Haircut - €20
+            </option>
+
+            <option value="Skin Fade">
+                Skin Fade - €25
+            </option>
+
+            <option value="Beard Trim">
+                Beard Trim - €12
+            </option>
+
+            <option value="Haircut + Beard">
+                Haircut + Beard - €30
+            </option>
+
+        </select>
+
+
+        <label for="barber">
+            Choose a Barber
+        </label>
+
+        <select id="barber">
+
+            <option value="">
+                Select Barber
+            </option>
+
+            <option value="Adam">
+                Adam
+            </option>
+
+            <option value="Youssef">
+                Youssef
+            </option>
+
+            <option value="Any Barber">
+                Any Barber
+            </option>
+
+        </select>
+
+
+        <label for="date">
+            Choose a Date
+        </label>
+
+        <input
+            type="date"
+            id="date"
+        >
+
+
+        <label for="time">
+            Choose a Time
+        </label>
+
+        <select id="time">
+
+            <option value="">
+                Select Time
+            </option>
+
+            <option value="10:00 AM">
+                10:00 AM
+            </option>
+
+            <option value="11:00 AM">
+                11:00 AM
+            </option>
+
+            <option value="12:00 PM">
+                12:00 PM
+            </option>
+
+            <option value="1:00 PM">
+                1:00 PM
+            </option>
+
+            <option value="2:00 PM">
+                2:00 PM
+            </option>
+
+            <option value="3:00 PM">
+                3:00 PM
+            </option>
+
+            <option value="4:00 PM">
+                4:00 PM
+            </option>
+
+            <option value="5:00 PM">
+                5:00 PM
+            </option>
+
+            <option value="6:00 PM">
+                6:00 PM
+            </option>
+
+        </select>
+
+
+        <button
+            type="button"
+            class="btn gold-btn"
+            id="bookButton"
+        >
+            Book on WhatsApp
+        </button>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ==================================================
+     LOCATION
+================================================== -->
+
+<section
+    id="location"
+    class="location"
+>
+
+    <p class="section-small">
+        FIND US
+    </p>
+
+    <h2>
+        Visit Obba Barbershop
+    </h2>
+
+
+    <div class="location-container">
+
+
+        <div class="location-info">
+
+            <h3>
+                Opening Hours
+            </h3>
+
+            <p>
+                Monday - Friday: 9:00 AM - 7:00 PM
+            </p>
+
+            <p>
+                Saturday: 9:00 AM - 6:00 PM
+            </p>
+
+            <p>
+                Sunday: Closed
+            </p>
+
+
+            <h3>
+                Address
+            </h3>
+
+            <p>
+                123 Main Street,<br>
+                Dublin,<br>
+                Ireland
+            </p>
+
+
+            <a
+                href="https://maps.google.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn gold-btn"
+            >
+                Get Directions
+            </a>
+
+        </div>
+
+
+        <div class="map-box">
+
+            <iframe
+                src="https://www.google.com/maps?q=Dublin,Ireland&output=embed"
+                loading="lazy"
+                title="Obba Barbershop Location"
+            >
+            </iframe>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ==================================================
+     CONTACT
+================================================== -->
+
+<section
+    id="contact"
+    class="contact"
+>
+
+    <p class="section-small">
+        GET IN TOUCH
+    </p>
+
+    <h2>
+        Contact Us
+    </h2>
+
+
+    <p class="contact-intro">
+        Have a question or want to book your next cut?
+        Get in touch with Obba Barbershop.
+    </p>
+
+
+    <div class="contact-container">
+
+
+        <!-- PHONE -->
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                ☎
+            </div>
+
+            <h3>
+                Call Us
+            </h3>
+
+            <p>
+                +353 87 123 4567
+            </p>
+
+            <a href="tel:+353871234567">
+                Call Now
+            </a>
+
+        </div>
+
+
+        <!-- WHATSAPP -->
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                ✆
+            </div>
+
+            <h3>
+                WhatsApp
+            </h3>
+
+            <p>
+                Book or ask about availability.
+            </p>
+
+            <a
+                href="https://wa.me/353871234567"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Message Us
+            </a>
+
+        </div>
+
+
+        <!-- INSTAGRAM -->
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                ◎
+            </div>
+
+            <h3>
+                Instagram
+            </h3>
+
+            <p>
+                @obbabarbershop
+            </p>
+
+            <a href="#">
+                Follow Us
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- CONTACT CTA -->
+
+    <div class="contact-booking">
+
+        <h3>
+            Ready for a Fresh Cut?
+        </h3>
+
+        <p>
+            Choose your service, barber and preferred time.
+        </p>
+
+        <a
+            href="#booking"
+            class="btn gold-btn"
+        >
+            Book Appointment
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==================================================
+     FOOTER
+================================================== -->
+
+<footer class="footer">
+
+
+    <div class="footer-container">
+
+
+        <div class="footer-brand">
+
+            <h2>
+                OBBA
+            </h2>
+
+            <p>
+                Sharp Cuts. Clean Style.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="#home">
+                Home
+            </a>
+
+            <a href="#services">
+                Services
+            </a>
+
+            <a href="#barbers">
+                Barbers
+            </a>
+
+            <a href="#gallery">
+                Gallery
+            </a>
+
+            <a href="#booking">
+                Booking
+            </a>
+
+            <a href="#location">
+                Location
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Obba Barbershop. All Rights Reserved.
+        </p>
+
+    </div>
+
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
